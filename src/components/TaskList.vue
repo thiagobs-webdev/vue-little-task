@@ -1,5 +1,5 @@
 <template>
-    <ul class="list-group">
+    <ul class="list-group border border-1 border-secondary">
       <li 
         v-for="task in props.tasks"
         :key="task.id"
@@ -11,7 +11,7 @@
             class="flex-grow-1"
             :class="task.completed ? 'text-decoration-line-through text-muted' : null"
           >{{ task.name }}</span>
-          <button class="btn btn-primary btn-sm" @click="editTask(task)">Editar</button>
+          <button class="btn btn-warning btn-sm" @click="editTask(task)">Editar</button>
           <button class="btn btn-danger btn-sm" @click="task.state = 'delete'">Excluir</button>
         </template>
 

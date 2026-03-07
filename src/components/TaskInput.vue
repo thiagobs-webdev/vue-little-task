@@ -4,7 +4,7 @@
         v-model="task"
         type="text" 
         placeholder="Adicionar uma nova tarefa..." 
-        class="form-control"
+        class="form-control border border-1 border-success"
         @keyup.enter="addTask"
       >
       <button 
